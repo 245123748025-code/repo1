@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aadhaar Card Demo</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.card{
+    width:350px;
+    height:220px;
+    background:#ffffff;
+    border:2px solid #000;
+    border-radius:10px;
+    padding:10px;
+    margin:50px auto;
+    position:relative;
+    box-shadow:0 0 10px rgba(0,0,0,0.3);
+}
+
+.header{
+    text-align:center;
+}
+
+.header img{
+    width:50px;
+}
+
+.india{
+    color:green;
+    font-weight:bold;
+    font-size:14px;
+}
+
+.photo{
+    width:80px;
+    height:100px;
+    border:1px solid #000;
+    position:absolute;
+    top:70px;
+    left:15px;
+}
+
+.details{
+    position:absolute;
+    top:70px;
+    left:110px;
+    font-size:14px;
+}
+
+.number{
+    position:absolute;
+    bottom:15px;
+    left:20px;
+    font-size:18px;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.footer{
+    position:absolute;
+    bottom:5px;
+    right:10px;
+    font-size:10px;
+    color:#555;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="header">
+        <img src="https://upload.wikimedia.org/wikipedia/en/thumb/4/41/Emblem_of_India.svg/120px-Emblem_of_India.svg.png" alt="India Logo">
+        <div>Government of India</div>
+        <div class="india">भारत सरकार</div>
+    </div>
+
+    <img src="https://via.placeholder.com/80x100" class="photo" alt="Photo">
+
+    <div class="details">
+        <p><strong>Name:</strong> Moguram vivek</p>
+        <p><strong>DOB:</strong> 09/12/2005</p>
+        <p><strong>Gender:</strong> Male</p>
+    </div>
+
+    <div class="number">
+        939232112169
+    </div>
+
+    <div class="footer">
+        Aadhaar - UIDAI
+    </div>
+
+</div>
+
+</body>
+</html>
